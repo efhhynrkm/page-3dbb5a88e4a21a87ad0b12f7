@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "98ccacb6d10eda8865bd8a85",
+  "owner": "efhhynrkm",
+  "repo": "page-3dbb5a88e4a21a87ad0b12f7",
+  "title": "魅影极速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3dbb5a88e4a21a87ad0b12f7",
+      "a": "魅影极速",
+      "b": "机场官网线路发布页",
+      "entity": "魅影极速",
+      "brand": "魅影极速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b64dcf5bf0b10b6cb5b58682e536c19ad1fc752e988aebc26e80ee1ca4259b66",
+      "content": {
+        "primary_entity": "魅影极速",
+        "keyword1": "魅影极速",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，再按照订阅配置文档完成导入。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选择套餐，下载对应客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选择适合你的套餐配置",
+          "AI_DESCRIPTION": "，专为跨境访问、流媒体观看与低延迟游戏场景设计。提供基础版、旗舰版、团队版三档订阅，月付与年付灵活切换，流量从 100GB 到 1000GB 不等，支持 3 至 20 台设备同时在线。全线采用中转与专线混合节点，旗舰版与团队版提供 IPLC 专线及流媒体原生解锁，适合对速度和稳定性有更高要求的用户。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合日常浏览和轻度流媒体使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB 流量，支持 5 台设备同时在线，提供 IPLC 专线游戏加速和全节点流媒体解锁。",
+          "AI_FAQ_ANSWER_3": "团队版每月 1000GB 流量，支持 20 台设备同时在线，提供 VIP 高带宽节点和企业定制路由。",
+          "AI_FAQ_ANSWER_4": "支持月付和年付两种方式，年付相比月付累计更划算，可按使用周期灵活选择。",
+          "AI_FAQ_ANSWER_5": "订阅导入后，在对应客户端中选择节点并连接即可使用，具体步骤可参考客户端配置文档。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版套餐包含什么？",
+          "AI_FAQ_QUESTION_2": "旗舰版和基础版有什么区别？",
+          "AI_FAQ_QUESTION_3": "团队版适合哪些场景？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选？",
+          "AI_FAQ_QUESTION_5": "订阅配置后怎么使用？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月实际使用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台，按常用设备数量匹配。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供 IPLC 专线优化，普通线路节点池覆盖日常访问需求。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按线路需求选档",
+          "AI_GUIDE_INTRO": "从选择套餐到完成订阅配置，按步骤操作即可。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "魅影极速提供基础版、旗舰版、团队版三档订阅，覆盖 100GB 至 1000GB 月流量，支持 3 至 20 台设备同时在线，采用中转与 IPLC 专线混合节点，满足流媒体、游戏加速与团队协作等场景。",
+          "AI_HERO_SUBTITLE": "魅影极速多档订阅灵活选择",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统是否在客户端支持列表内，并查看套餐适配要求。",
+          "AI_STEP_TEXT_3": "下载对应客户端，导入订阅链接，按客户端文档完成节点配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "魅影极速订阅配置"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "iupocwe.cn",
+    "host": "iupocwe.cn"
+  },
+  "file_hashes": {
+    "index.html": "d978f6be38ee25e458d731c31e40a3c423abd8cca21deedd09f407d13e5d9a18",
+    "sitemap.xml": "f72a9a33dadeb57a9375cafd1ee680c95db277616883ffdd87a1ac7395a0e5c5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4e01b4daabcec4a12d138707692c8c9470f616f5263320b41473404ed7693b70",
+    "robots.txt": "50e62620a771efe5afcec042f4b170d184df6bca1564d4269d6c2d39469e4c53",
+    "905597e6b5a814db7c761b36dcbe3ece.txt": "62e330f15bd4a78c5affef20c6932cef07f5fb8ad38e0db44bf1f1f5400bb75b"
+  },
+  "revision": "e058777ed198f2d04ea5d64a30da2962d50fdcf3aee89069a12663c78878f74e"
+}
